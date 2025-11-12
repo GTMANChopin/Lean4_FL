@@ -1,0 +1,48 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["39373f0467666c05.olean"],
+  "i": "9358da33d607736a.ilean",
+  "c": "a44c6b90e254ca50.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/user/Desktop/Lean4/.lake/packages/Cli/.lake/build/lib/lean:/Users/user/Desktop/Lean4/.lake/packages/batteries/.lake/build/lib/lean:/Users/user/Desktop/Lean4/.lake/packages/Qq/.lake/build/lib/lean:/Users/user/Desktop/Lean4/.lake/packages/aesop/.lake/build/lib/lean:/Users/user/Desktop/Lean4/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/user/Desktop/Lean4/.lake/packages/importGraph/.lake/build/lib/lean:/Users/user/Desktop/Lean4/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/user/Desktop/Lean4/.lake/packages/plausible/.lake/build/lib/lean:/Users/user/Desktop/Lean4/.lake/packages/mathlib/.lake/build/lib/lean:/Users/user/Desktop/Lean4/.lake/build/lib/lean /Users/user/.elan/toolchains/leanprover--lean4---v4.25.0-rc2/bin/lean /Users/user/Desktop/Lean4/FL/Core/Types.lean -o /Users/user/Desktop/Lean4/.lake/build/lib/lean/FL/Core/Types.olean -i /Users/user/Desktop/Lean4/.lake/build/lib/lean/FL/Core/Types.ilean -c /Users/user/Desktop/Lean4/.lake/build/ir/FL/Core/Types.c --setup /Users/user/Desktop/Lean4/.lake/build/ir/FL/Core/Types.setup.json --json",
+   "level": "trace"},
+  {"message":
+   "FL/Core/Types.lean:23:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`",
+   "level": "warning"},
+  {"message":
+   "FL/Core/Types.lean:99:16: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`",
+   "level": "warning"},
+  {"message":
+   "FL/Core/Types.lean:91:30: This simp argument is unused:\n  add_left_comm\n\nHint: Omit it from the simp argument list.\n  simp [hi, ih, add_comm, a̵d̵d̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵add_assoc, add_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+   "level": "warning"},
+  {"message":
+   "FL/Core/Types.lean:91:45: This simp argument is unused:\n  add_assoc\n\nHint: Omit it from the simp argument list.\n  simp [hi, ih, add_comm, add_left_comm, a̵d̵d̵_̵a̵s̵s̵o̵c̵,̵ ̵add_smul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+   "level": "warning"}],
+ "inputs":
+ [["FL.Core.Types:deps",
+   [["deps",
+     [["FL/FL:extraDep", [["@FL:extraDep", "00000000000006bb"]]],
+      ["imports",
+       [["Mathlib.MeasureTheory.Measure.ProbabilityMeasure transitive imports (legacy)",
+         "003f512a697da547"],
+        ["Mathlib.MeasureTheory.Measure.ProbabilityMeasure:importAllArts",
+         "37936ac7794a6b0a"],
+        ["Mathlib.Algebra.Module.Basic transitive imports (legacy)",
+         "86e34d10453573c7"],
+        ["Mathlib.Algebra.Module.Basic:importAllArts", "4bf7937692125c1c"],
+        ["Mathlib.Data.Finset.Basic transitive imports (legacy)",
+         "aa27ac5bbabe6b42"],
+        ["Mathlib.Data.Finset.Basic:importAllArts", "f01d4eea62196b65"]]]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.25.0, commit 744f98064b056ee27fc8c97f524797c8cc96f436",
+   "4bbac11c6209e48b"],
+  ["/Users/user/Desktop/Lean4/FL/Core/Types.lean", "a00fa755048df597"],
+  ["options", "00000000000006bb"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "a4372de0c630ff72"}
